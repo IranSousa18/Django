@@ -1,20 +1,23 @@
-# Ambiente virtual
-.venv/
-
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
 # Django
 db.sqlite3
 *.log
+staticfiles/
 
 # Variáveis de ambiente
 .env
 .env.*
 
-# IDE / Editor
+# IDE
 .vscode/
 .idea/
 
